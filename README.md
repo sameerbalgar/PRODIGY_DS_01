@@ -19,12 +19,12 @@ This project visualizes both a **categorical variable** (number of countries/ter
 ## Key Visuals & Insights
 
 ### 1. Countries by Region (Bar Chart — Categorical)
-[charts/region_bar_chart.png]
+![Countries by Region](charts/region_bar_chart.png)
 - **Europe & Central Asia** has the most countries/territories (**58**), followed by **Sub-Saharan Africa** (**48**).
 - **North America** has the fewest (**3**), and **South Asia** has **6**.
 
 ### 2. Country Population Distribution (Histogram — Continuous)
-[charts/population_histogram.png]
+![Country Population Distribution](charts/population_histogram.png)
 - The distribution is **heavily right-skewed**: most countries sit below 50M people, while **India** and **China** exceed 1.4B.
 - Because of these outliers, the **mean (37.4M)** is nearly **5.7× higher** than the **median (6.6M)**—showing why the median is a better measure of a "typical" country's population.
 
